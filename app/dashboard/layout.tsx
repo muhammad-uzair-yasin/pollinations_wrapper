@@ -1,5 +1,6 @@
 import { DashboardSidebar } from "@/components/dashboard/DashboardSidebar";
 
+// Dashboard shell: sidebar (Overview, API Keys, Playground, Models, Analytics, Billing, Docs) + main content.
 export default function DashboardLayout({
   children,
 }: {
