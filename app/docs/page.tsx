@@ -8,7 +8,6 @@ import { SpeechToTextSection } from "@/components/docs/SpeechToTextSection";
 import { ResponsesSection } from "@/components/docs/ResponsesSection";
 import { ModelsSection } from "@/components/docs/ModelsSection";
 import { UsageStatisticsSection } from "@/components/docs/UsageStatisticsSection";
-import { ResourcesSection } from "@/components/docs/ResourcesSection";
 
 export default function DocsPage() {
   return (
@@ -23,7 +22,6 @@ export default function DocsPage() {
       <ResponsesSection />
       <ModelsSection />
       <UsageStatisticsSection />
-      <ResourcesSection />
     </>
   );
 }
