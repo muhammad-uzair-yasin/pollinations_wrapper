@@ -18,10 +18,10 @@ progress:
 
 ## Current Position
 
-**Phase:** 8 (Analytics page)  
-**Plan:** 01 complete  
-**Status:** Milestone complete
-**Last activity:** 2026-02-28 — Phase 08 Plan 01: Analytics page (sidebar link, three chart cards, Export CSV)
+**Phase:** 4 (Dashboard sidebar and Overview page)  
+**Plan:** 02 complete  
+**Status:** Phase 04 Plan 02 executed; SUMMARY in .planning/phases/04-dashboard-sidebar-and-overview-page/04-02-SUMMARY.md
+**Last activity:** 2026-02-28 — Phase 04 Plan 02: Overview page (stat cards, 7-Day Token Analytics, Top Models donut, Hourly Usage, 7-Day Detail table)
 
 ## Project Reference
 
@@ -42,6 +42,7 @@ See: .planning/PROJECT.md
 - **Phase 04 Plan 01:** Dashboard shell — store (activeNavId, commandPaletteOpen), layout, DashboardLayout, sidebar (OmniGenAI, MENU nav, active state, badges, Upgrade Plan, ⌘K), CommandPalette (cmdk) (a4ed19e, 4680071)
 - **Phase 07 Plan 01:** Models page — /dashboard/models with header, ModelsCategoryStats (IMAGE active), controls, ModelsGrid; dashboard layout/sidebar with Models link (0451341, fd56367)
 - **Phase 08 Plan 01:** Analytics page — /dashboard/analytics, DashboardSidebar with Analytics (BarChart3) and active state; Requests by Model / Tokens by Model donut charts, Hourly Usage & Tokens bar chart; Export CSV per card (04a57c6, aa199a2)
+- **Phase 04 Plan 02:** Overview page — /dashboard renders OverviewPage with OverviewCards (Tokens Used Today, Requests Today, Plan Expiry), OverviewCharts (7-Day Token Analytics, Top Models 7d donut, Today's Hourly Usage), OverviewTable (7-Day Detail); mock data; Recharts (1df5c06, 1c47c6c)
 
 ### Quick Tasks Completed
 
@@ -55,10 +56,11 @@ See: .planning/PROJECT.md
 | 6 | Add image gen test to spec and speech to text sections (screenshots 09-14) | 2026-02-28 | beba59b | Verified | [5-add-image-gen-test-to-spec-and-speech-to](./quick/5-add-image-gen-test-to-spec-and-speech-to/) |
 | 7 | Remove Moderations section and implement Responses, Models, and Usage Statistics sections | 2026-02-28 | 14ee2c5 | Verified | [6-remove-moderations-section-and-implement](./quick/6-remove-moderations-section-and-implement/) |
 | 8 | Remove Discord Community, Available Models, and Pricing from docs | 2026-02-28 | f961945 | | [7-remove-discord-community-available-model](./quick/7-remove-discord-community-available-model/) |
-| 9 | Add proper heading and styling in each section of docs page; professional UI with divs and clear section separation | 2026-02-28 | (pending) | Verified | [8-add-proper-heading-and-styling-in-each-s](./quick/8-add-proper-heading-and-styling-in-each-s/) |
+| 9 | Add proper heading and styling in each section of docs page; professional UI with divs and clear section separation | 2026-02-28 | 3640baf | Verified | [8-add-proper-heading-and-styling-in-each-s](./quick/8-add-proper-heading-and-styling-in-each-s/) |
 
 **Last activity:** 2026-02-28 — Completed quick task 9: Docs section card wrappers and uniform heading styling
 
 ## Decisions Log
 
 - **04-01:** Command Palette open state and ⌘K in store + CommandPalette; sidebar button calls setCommandPaletteOpen. Active nav synced from pathname to store for header title.
+- **04-02:** Recharts used for Overview charts (line, donut, bar); mock data in overviewMockData.ts.
