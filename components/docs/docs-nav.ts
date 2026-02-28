@@ -31,12 +31,4 @@ export const docsNavSections: NavSection[] = [
       { label: "Usage Statistics", href: "#usage-statistics", icon: "chart" },
     ],
   },
-  {
-    title: "RESOURCES",
-    items: [
-      { label: "Discord Community", href: "#discord", icon: "discord", external: true },
-      { label: "Available Models", href: "#available-models", icon: "models" },
-      { label: "Pricing", href: "#pricing", icon: "chart" },
-    ],
-  },
 ];
