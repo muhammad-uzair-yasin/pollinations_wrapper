@@ -5,6 +5,7 @@ import { PricingCards } from "@/components/landing/PricingCards";
 import { PricingCTA } from "@/components/landing/PricingCTA";
 import { ComparePlansTable } from "@/components/landing/ComparePlansTable";
 import { TokenUsageSection } from "@/components/landing/TokenUsageSection";
+import { PricingFAQ } from "@/components/landing/PricingFAQ";
 
 export default function PricingPage() {
   return (
@@ -16,6 +17,7 @@ export default function PricingPage() {
         <PricingCTA />
         <ComparePlansTable />
         <TokenUsageSection />
+        <PricingFAQ />
       </main>
       <Footer />
     </div>
