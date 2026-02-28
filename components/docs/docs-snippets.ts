@@ -232,3 +232,30 @@ export const responsesStreamingCurl = `curl -X POST ${BASE}/chat/completions \\
   -H "Authorization: Bearer YOUR_API_KEY" \\
   -d '{"model": "gpt-4o", "messages": [{"role": "user", "content": "Hello"}], "stream": true}' \\
   -N`;
+
+// --- Models (GET /v1/models) ---
+export const modelsCurl = `curl -X GET ${BASE}/models \\
+  -H "Authorization: Bearer YOUR_API_KEY"`;
+
+export const modelsFetch = `const response = await fetch("${BASE}/models", {
+  method: "GET",
+  headers: { "Authorization": "Bearer YOUR_API_KEY" }
+});
+const data = await response.json();`;
+
+export const modelsNode = `const response = await fetch("${BASE}/models", {
+  method: "GET",
+  headers: { "Authorization": "Bearer YOUR_API_KEY" }
+});
+const data = await response.json();`;
+
+// --- Usage Statistics (GET /account/usage) ---
+const ACCOUNT_BASE = "https://api.omnigenai.com";
+export const usageCurl = `curl -X GET ${ACCOUNT_BASE}/account/usage \\
+  -H "Authorization: Bearer YOUR_API_KEY"`;
+
+export const usageFetch = `const response = await fetch("${ACCOUNT_BASE}/account/usage", {
+  method: "GET",
+  headers: { "Authorization": "Bearer YOUR_API_KEY" }
+});
+const data = await response.json();`;
