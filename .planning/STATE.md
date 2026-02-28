@@ -48,7 +48,7 @@ See: .planning/PROJECT.md
 | 4 | Create models page like screenshots/models_page.png | 2026-02-28 | 4146e79 | | [4-create-models-page-like-screenshots](./quick/4-create-models-page-like-screenshots/) |
 | 5 | Create pricing page matching screenshots/priicing_page.png | 2026-02-28 | 5d9eb91 | Verified | [4-create-pricing-page-matching-screenshots](./quick/4-create-pricing-page-matching-screenshots/) |
 | 6 | Add image gen test to spec and speech to text sections (screenshots 09-14) | 2026-02-28 | beba59b | Verified | [5-add-image-gen-test-to-spec-and-speech-to](./quick/5-add-image-gen-test-to-spec-and-speech-to/) |
-| 7 | Remove Moderations section and implement Responses, Models, and Usage Statistics sections | 2026-02-28 | (pending) | Verified | [6-remove-moderations-section-and-implement](./quick/6-remove-moderations-section-and-implement/) |
+| 7 | Remove Moderations section and implement Responses, Models, and Usage Statistics sections | 2026-02-28 | 14ee2c5 | Verified | [6-remove-moderations-section-and-implement](./quick/6-remove-moderations-section-and-implement/) |
 
 **Last activity:** 2026-02-28 — Completed quick task 7: Remove Moderations; implement Responses, Models, Usage Statistics
 
