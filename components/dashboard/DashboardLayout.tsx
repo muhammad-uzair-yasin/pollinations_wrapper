@@ -1,38 +1,19 @@
 "use client";
 
-import { useEffect } from "react";
-import { usePathname } from "next/navigation";
 import { useDashboardStore, getDashboardNavTitle } from "@/store/use-dashboard-store";
-import type { DashboardNavId } from "@/store/use-dashboard-store";
 import { DashboardSidebar } from "./DashboardSidebar";
-
-const pathToNavId: Record<string, DashboardNavId> = {
-  "/dashboard": "overview",
-  "/dashboard/keys": "keys",
-  "/dashboard/playground": "playground",
-  "/dashboard/models": "models",
-  "/dashboard/analytics": "analytics",
-  "/dashboard/billing": "billing",
-  "/docs": "docs",
-};
+import { CommandPalette } from "./CommandPalette";
 
 export function DashboardLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const pathname = usePathname();
   const activeNavId = useDashboardStore((s) => s.activeNavId);
-  const setActiveNavId = useDashboardStore((s) => s.setActiveNavId);
   const pageTitle = getDashboardNavTitle(activeNavId);
 
-  useEffect(() => {
-    const navId = pathToNavId[pathname] ?? (pathname.startsWith("/dashboard") ? "overview" : activeNavId);
-    if (pathToNavId[pathname]) setActiveNavId(pathToNavId[pathname]);
-  }, [pathname, setActiveNavId]);
-
   return (
-    <div className="flex flex-1 min-h-screen">
+    <div className="flex flex-1 min-h-0">
       <DashboardSidebar />
       <div className="flex-1 min-h-0 flex flex-col">
         <header className="shrink-0 flex items-center gap-4 px-6 py-3 bg-landing-bg border-b border-white/10 text-white">
@@ -55,6 +36,7 @@ export function DashboardLayout({
           {children}
         </main>
       </div>
+      <CommandPalette />
     </div>
   );
 }
