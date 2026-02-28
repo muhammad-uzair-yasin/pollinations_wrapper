@@ -41,7 +41,7 @@ Plans:
 Plans:
 - [x] 03-01-PLAN.md — Wave 1: DocEndpointSection + EmbeddingsSection + ImageGenerationSection (completed 2026-02-28)
 - [x] 03-02-PLAN.md — Wave 2: TextToSpeech, SpeechToText, Moderations, Responses, Models, UsageStatistics, ResourcesSection (completed 2026-02-28)
-- [ ] 03-03-PLAN.md — Wave 3: Wire all sections into app/docs/page.tsx + verify
+- [x] 03-03-PLAN.md — Wave 3: Wire all sections into app/docs/page.tsx + verify (completed 2026-02-28)
 
 ### Phase 4: Dashboard sidebar and Overview page
 
