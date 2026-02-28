@@ -145,7 +145,7 @@ Plans:
   2. User sees additional Billing content/sections matching billing_page_part_02.png where applicable.
   3. User can navigate to Billing from the dashboard sidebar.
 
-**Plans:** 1 plan
+**Plans:** 1/1 plan complete
 
 Plans:
-- [ ] 09-01-PLAN.md — Billing route, summary cards, Purchase Plan + Your Invoices, Compare Plans section
+- [x] 09-01-PLAN.md — Billing route, summary cards, Purchase Plan + Your Invoices, Compare Plans section (completed 2026-02-28)
