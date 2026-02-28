@@ -20,7 +20,7 @@ import { useDashboardStore } from "@/store/use-dashboard-store";
 const navItems: { href: string; label: string; icon: typeof LayoutDashboard; navId: DashboardNavId; badge?: string }[] = [
   { href: "/dashboard", label: "Overview", icon: LayoutDashboard, navId: "overview" },
   { href: "/dashboard/keys", label: "API Keys", icon: Key, navId: "keys", badge: "1" },
-  { href: "/playground", label: "Playground", icon: FlaskConical, navId: "playground" },
+  { href: "/dashboard/playground", label: "Playground", icon: FlaskConical, navId: "playground" },
   { href: "/dashboard/models", label: "Models", icon: Server, navId: "models" },
   { href: "/dashboard/analytics", label: "Analytics", icon: BarChart3, navId: "analytics" },
   { href: "/dashboard/billing", label: "Billing", icon: FileText, navId: "billing" },
@@ -30,6 +30,7 @@ const navItems: { href: string; label: string; icon: typeof LayoutDashboard; nav
 function pathnameToNavId(pathname: string): DashboardNavId | null {
   if (pathname === "/dashboard" || pathname === "/dashboard/") return "overview";
   if (pathname.startsWith("/dashboard/keys")) return "keys";
+  if (pathname.startsWith("/dashboard/playground")) return "playground";
   if (pathname.startsWith("/playground")) return "playground";
   if (pathname.startsWith("/dashboard/models")) return "models";
   if (pathname.startsWith("/dashboard/analytics")) return "analytics";

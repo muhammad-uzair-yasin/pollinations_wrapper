@@ -17,7 +17,7 @@ const commands = [
 const idToHref: Record<string, string> = {
   overview: "/dashboard",
   keys: "/dashboard/keys",
-  playground: "/playground",
+  playground: "/dashboard/playground",
   models: "/dashboard/models",
   analytics: "/dashboard/analytics",
   billing: "/dashboard/billing",
