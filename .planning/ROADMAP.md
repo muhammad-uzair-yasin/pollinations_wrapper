@@ -52,7 +52,11 @@ Plans:
   3. User sees Overview page content matching overview_page.png when selecting Overview.
   4. User can trigger Command Palette (⌘K) from the dashboard.
 
-**Plans:** TBD
+**Plans:** 2 plans
+
+Plans:
+- [ ] 04-01-PLAN.md — Dashboard shell: sidebar (logo, MENU nav, active state, badges, Upgrade Plan, Command Palette ⌘K)
+- [ ] 04-02-PLAN.md — Overview page content matching overview_page.png (cards, charts, table)
 
 ### Phase 5: API Keys page
 
@@ -66,7 +70,10 @@ Plans:
   1. User sees API Keys page layout and content matching apikye_page.png.
   2. User can reach API Keys from the sidebar and the page renders correctly.
 
-**Plans:** TBD
+**Plans:** 1 plan
+
+Plans:
+- [ ] 05-01-PLAN.md — API Keys page content and components (toolbar, table, pagination) matching apikye_page.png; human verify layout and sidebar access
 
 ### Phase 6: Playground page (dashboard)
 
@@ -80,7 +87,10 @@ Plans:
   1. User sees Playground page in dashboard matching playground_page.png.
   2. User can navigate to Playground from the dashboard sidebar and see the correct layout.
 
-**Plans:** TBD
+**Plans:** 1 plan
+
+Plans:
+- [ ] 06-01-PLAN.md — Dashboard Playground route, main area (title, tabs, toolbar, empty state, input), right sidebar (CONFIGURATION + PARAMETERS); human verify layout
 
 ### Phase 7: Models page
 
@@ -94,7 +104,10 @@ Plans:
   1. User sees Models page content and layout matching model_page.png.
   2. User can navigate to Models from the dashboard sidebar.
 
-**Plans:** TBD
+**Plans:** 1 plan
+
+Plans:
+- [ ] 07-01-PLAN.md — Models page content (header, category stats, controls, grid) and sidebar link
 
 ### Phase 8: Analytics page
 
@@ -108,7 +121,10 @@ Plans:
   1. User sees Analytics page content and layout matching analytic_page.png.
   2. User can navigate to Analytics from the dashboard sidebar.
 
-**Plans:** TBD
+**Plans:** 1 plan
+
+Plans:
+- [ ] 08-01-PLAN.md — Analytics route, sidebar link, page shell; donut and bar charts with mock data and Export CSV
 
 ### Phase 9: Billing page(s)
 
