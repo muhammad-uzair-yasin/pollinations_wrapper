@@ -5,10 +5,10 @@ milestone_name: Dashboard from screenshots
 status: roadmap_ready
 last_updated: "2026-02-28"
 progress:
-  total_phases: 6
+  total_phases: 9
   completed_phases: 0
-  total_plans: 0
-  completed_plans: 0
+  total_plans: 1
+  completed_plans: 1
 ---
 
 # Project State
@@ -17,10 +17,10 @@ progress:
 
 ## Current Position
 
-**Phase:** 4 (Dashboard sidebar and Overview) — Not started  
-**Plan:** —  
-**Status:** Roadmap ready; next: plan Phase 4  
-**Last activity:** 2026-02-28 — v1.1 roadmap created (Phases 4–9)
+**Phase:** 7 (Models page)  
+**Plan:** 01 complete  
+**Status:** 07-01 executed; SUMMARY in .planning/phases/07-models-page/07-01-SUMMARY.md  
+**Last activity:** 2026-02-28 — Phase 07 Plan 01: Models page (header, category stats, controls, grid; sidebar link)
 
 ## Project Reference
 
@@ -37,6 +37,8 @@ See: .planning/PROJECT.md
 - Scroll-spy and active sidebar state
 - **Phase 1:** Docs page sections — Authentication, Chat Completions (endpoint, Code Examples tabs), Parameters table (15 params), Vision Support subsection
 - **Phase 2:** Playground page — top nav, sidebar (Chat/Images, New Chat, chat list, Settings), empty state, ChatHeader, ChatInputBar (model, input, auto-scroll, tokens, send); OmniGenAI branding, dark theme, UI only
+- **Phase 04 Plan 01:** Dashboard shell — store (activeNavId, commandPaletteOpen), layout, DashboardLayout, sidebar (OmniGenAI, MENU nav, active state, badges, Upgrade Plan, ⌘K), CommandPalette (cmdk) (a4ed19e, 4680071)
+- **Phase 07 Plan 01:** Models page — /dashboard/models with header, ModelsCategoryStats (IMAGE active), controls, ModelsGrid; dashboard layout/sidebar with Models link (0451341, fd56367)
 
 ### Quick Tasks Completed
 
@@ -55,4 +57,4 @@ See: .planning/PROJECT.md
 
 ## Decisions Log
 
-(Add as phases complete)
+- **04-01:** Command Palette open state and ⌘K in store + CommandPalette; sidebar button calls setCommandPaletteOpen. Active nav synced from pathname to store for header title.

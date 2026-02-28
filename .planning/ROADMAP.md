@@ -36,7 +36,12 @@ Plans:
 
 **Depends on:** Phase 1
 
-**Plans:** 0 plans
+**Plans:** 2/3 plans executed
+
+Plans:
+- [x] 03-01-PLAN.md — Wave 1: DocEndpointSection + EmbeddingsSection + ImageGenerationSection (completed 2026-02-28)
+- [ ] 03-02-PLAN.md — Wave 2: TextToSpeech, SpeechToText, Moderations, Responses, Models, UsageStatistics, ResourcesSection
+- [ ] 03-03-PLAN.md — Wave 3: Wire all sections into app/docs/page.tsx + verify
 
 ### Phase 4: Dashboard sidebar and Overview page
 
@@ -52,10 +57,10 @@ Plans:
   3. User sees Overview page content matching overview_page.png when selecting Overview.
   4. User can trigger Command Palette (⌘K) from the dashboard.
 
-**Plans:** 2 plans
+**Plans:** 1/2 plans executed
 
 Plans:
-- [ ] 04-01-PLAN.md — Dashboard shell: sidebar (logo, MENU nav, active state, badges, Upgrade Plan, Command Palette ⌘K)
+- [x] 04-01-PLAN.md — Dashboard shell: sidebar (logo, MENU nav, active state, badges, Upgrade Plan, Command Palette ⌘K) — 2026-02-28
 - [ ] 04-02-PLAN.md — Overview page content matching overview_page.png (cards, charts, table)
 
 ### Phase 5: API Keys page
