@@ -20,7 +20,7 @@ progress:
 
 **Phase:** 4 (Dashboard sidebar and Overview page)  
 **Plan:** 02 complete  
-**Status:** Ready to plan
+**Status:** Phase 04 Plan 02 executed; SUMMARY in .planning/phases/04-dashboard-sidebar-and-overview-page/04-02-SUMMARY.md
 **Last activity:** 2026-02-28 — Phase 04 Plan 02: Overview page (stat cards, 7-Day Token Analytics, Top Models donut, Hourly Usage, 7-Day Detail table)
 
 ## Project Reference
