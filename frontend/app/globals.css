@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --landing-bg: #0a0a0a;
+  --landing-card: #171720;
+  --landing-surface: #1e1e28;
+  --landing-border: rgba(255, 255, 255, 0.08);
+  --accent-from: #5c6dff;
+  --accent-to: #9b70ff;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
