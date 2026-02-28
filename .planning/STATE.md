@@ -55,8 +55,9 @@ See: .planning/PROJECT.md
 | 6 | Add image gen test to spec and speech to text sections (screenshots 09-14) | 2026-02-28 | beba59b | Verified | [5-add-image-gen-test-to-spec-and-speech-to](./quick/5-add-image-gen-test-to-spec-and-speech-to/) |
 | 7 | Remove Moderations section and implement Responses, Models, and Usage Statistics sections | 2026-02-28 | 14ee2c5 | Verified | [6-remove-moderations-section-and-implement](./quick/6-remove-moderations-section-and-implement/) |
 | 8 | Remove Discord Community, Available Models, and Pricing from docs | 2026-02-28 | f961945 | | [7-remove-discord-community-available-model](./quick/7-remove-discord-community-available-model/) |
+| 9 | Add proper heading and styling in each section of docs page; professional UI with divs and clear section separation | 2026-02-28 | (pending) | Verified | [8-add-proper-heading-and-styling-in-each-s](./quick/8-add-proper-heading-and-styling-in-each-s/) |
 
-**Last activity:** 2026-02-28 — Completed quick task 8: Remove Discord, Available Models, Pricing from docs
+**Last activity:** 2026-02-28 — Completed quick task 9: Docs section card wrappers and uniform heading styling
 
 ## Decisions Log
 
