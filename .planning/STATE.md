@@ -36,9 +36,10 @@ See: .planning/PROJECT.md
 | # | Description | Date | Commit | Directory |
 |---|-------------|------|--------|-----------|
 | 1 | the sidebar should be static it should not move up and down only the enter section should change | 2026-02-28 | 5193045 | [1-the-sidebar-should-be-static-it-should-n](./quick/1-the-sidebar-should-be-static-it-should-n/) |
-| 2 | Playground Settings modal and Playground Images view from screenshots plaground_stting_page.png and play_ground_image_version.png | 2026-02-28 | (pending) | [2-playground-settings-modal-and-playground](./quick/2-playground-settings-modal-and-playground/) |
+| 2 | Playground Settings modal and Playground Images view from screenshots plaground_stting_page.png and play_ground_image_version.png | 2026-02-28 | 06f0f4b | [2-playground-settings-modal-and-playground](./quick/2-playground-settings-modal-and-playground/) |
+| 3 | Add Chat Completions section to match doc_03 (copy and table headers) | 2026-02-28 | bc9b9e8 | [3-add-chat-completions-section-to-match-do](./quick/3-add-chat-completions-section-to-match-do/) |
 
-**Last activity:** 2026-02-28 — Completed quick task 2: Playground Settings modal and Playground Images view
+**Last activity:** 2026-02-28 — Completed quick task 3: Chat Completions section aligned with doc_03
 
 ## Decisions Log
 
