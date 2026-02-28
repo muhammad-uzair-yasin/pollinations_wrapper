@@ -19,7 +19,7 @@
 - [ ] **DASH-03**: User sees API Keys page matching apikye_page.png
 - [ ] **DASH-04**: User sees Playground page in dashboard matching playground_page.png
 - [x] **DASH-05**: User sees Models page matching model_page.png
-- [ ] **DASH-06**: User sees Analytics page matching analytic_page.png
+- [x] **DASH-06**: User sees Analytics page matching analytic_page.png
 - [ ] **DASH-07**: User sees Billing page(s) matching billing_page.png and billing_page_part_02.png
 
 ### Traceability
@@ -36,5 +36,5 @@
 | DASH-03 | 5 | Pending |
 | DASH-04 | 6 | Pending |
 | DASH-05 | 7 | Complete |
-| DASH-06 | 8 | Pending |
+| DASH-06 | 8 | Complete |
 | DASH-07 | 9 | Pending |
