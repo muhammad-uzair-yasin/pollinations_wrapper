@@ -39,6 +39,7 @@ See: .planning/PROJECT.md
 - **Phase 1:** Docs page sections — Authentication, Chat Completions (endpoint, Code Examples tabs), Parameters table (15 params), Vision Support subsection
 - **Phase 2:** Playground page — top nav, sidebar (Chat/Images, New Chat, chat list, Settings), empty state, ChatHeader, ChatInputBar (model, input, auto-scroll, tokens, send); OmniGenAI branding, dark theme, UI only
 - **Phase 3 Plan 01:** DocEndpointSection + EmbeddingsSection + ImageGenerationSection (03-01-SUMMARY.md)
+- **Phase 3 Plan 02:** ModerationsSection + ResourcesSection (#discord, #available-models, #pricing); TTS, STT, Responses, Models, UsageStatistics verified (03-02-SUMMARY.md; 7342701, b9f1ff2, c9afd42)
 - **Phase 04 Plan 01:** Dashboard shell — store (activeNavId, commandPaletteOpen), layout, DashboardLayout, sidebar (OmniGenAI, MENU nav, active state, badges, Upgrade Plan, ⌘K), CommandPalette (cmdk) (a4ed19e, 4680071)
 - **Phase 07 Plan 01:** Models page — /dashboard/models with header, ModelsCategoryStats (IMAGE active), controls, ModelsGrid; dashboard layout/sidebar with Models link (0451341, fd56367)
 - **Phase 08 Plan 01:** Analytics page — /dashboard/analytics, DashboardSidebar with Analytics (BarChart3) and active state; Requests by Model / Tokens by Model donut charts, Hourly Usage & Tokens bar chart; Export CSV per card (04a57c6, aa199a2)
