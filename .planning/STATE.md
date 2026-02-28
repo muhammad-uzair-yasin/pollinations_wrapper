@@ -2,10 +2,10 @@
 gsd_state_version: 1.0
 milestone: v1.1
 milestone_name: Dashboard from screenshots
-status: defining_requirements
+status: roadmap_ready
 last_updated: "2026-02-28"
 progress:
-  total_phases: 0
+  total_phases: 6
   completed_phases: 0
   total_plans: 0
   completed_plans: 0
@@ -17,10 +17,10 @@ progress:
 
 ## Current Position
 
-**Phase:** Not started (defining requirements)  
+**Phase:** 4 (Dashboard sidebar and Overview) — Not started  
 **Plan:** —  
-**Status:** Defining requirements  
-**Last activity:** 2026-02-28 — Milestone v1.1 started
+**Status:** Roadmap ready; next: plan Phase 4  
+**Last activity:** 2026-02-28 — v1.1 roadmap created (Phases 4–9)
 
 ## Project Reference
 

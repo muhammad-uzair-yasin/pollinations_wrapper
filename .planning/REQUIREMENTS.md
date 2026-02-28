@@ -31,10 +31,10 @@
 | DOCS-03 | 1 | Complete |
 | DOCS-04 | 1 | Complete |
 | DOCS-05 | 1 | Complete |
-| DASH-01 | TBD | Pending |
-| DASH-02 | TBD | Pending |
-| DASH-03 | TBD | Pending |
-| DASH-04 | TBD | Pending |
-| DASH-05 | TBD | Pending |
-| DASH-06 | TBD | Pending |
-| DASH-07 | TBD | Pending |
+| DASH-01 | 4 | Pending |
+| DASH-02 | 4 | Pending |
+| DASH-03 | 5 | Pending |
+| DASH-04 | 6 | Pending |
+| DASH-05 | 7 | Pending |
+| DASH-06 | 8 | Pending |
+| DASH-07 | 9 | Pending |

@@ -22,7 +22,7 @@
 
 **Depends on:** Phase 1
 
-**Plans:** 2 plans (2 waves)
+**Plans:** 2/2 plans complete
 
 Plans:
 - [ ] 02-01-PLAN.md (Wave 1: lucide + store + layout shell)
@@ -37,3 +37,90 @@ Plans:
 **Depends on:** Phase 1
 
 **Plans:** 0 plans
+
+### Phase 4: Dashboard sidebar and Overview page
+
+**Goal:** User has a Navy-style dashboard shell with sidebar (logo, MENU nav, active state, badges, Upgrade Plan, Command Palette ⌘K) and an Overview page matching overview_page.png.
+
+**Depends on:** Phase 3
+
+**Requirements:** DASH-01, DASH-02
+
+**Success Criteria** (what must be TRUE):
+  1. User sees dashboard sidebar with logo, MENU nav items, active state, badges, Upgrade Plan, and Command Palette (⌘K) entry.
+  2. User can navigate sidebar items and see the active item highlighted.
+  3. User sees Overview page content matching overview_page.png when selecting Overview.
+  4. User can trigger Command Palette (⌘K) from the dashboard.
+
+**Plans:** TBD
+
+### Phase 5: API Keys page
+
+**Goal:** User sees the API Keys page matching apikye_page.png (list/create/revoke keys layout and content).
+
+**Depends on:** Phase 4
+
+**Requirements:** DASH-03
+
+**Success Criteria** (what must be TRUE):
+  1. User sees API Keys page layout and content matching apikye_page.png.
+  2. User can reach API Keys from the sidebar and the page renders correctly.
+
+**Plans:** TBD
+
+### Phase 6: Playground page (dashboard)
+
+**Goal:** User sees the Playground page inside the dashboard matching playground_page.png.
+
+**Depends on:** Phase 5
+
+**Requirements:** DASH-04
+
+**Success Criteria** (what must be TRUE):
+  1. User sees Playground page in dashboard matching playground_page.png.
+  2. User can navigate to Playground from the dashboard sidebar and see the correct layout.
+
+**Plans:** TBD
+
+### Phase 7: Models page
+
+**Goal:** User sees the Models page matching model_page.png.
+
+**Depends on:** Phase 6
+
+**Requirements:** DASH-05
+
+**Success Criteria** (what must be TRUE):
+  1. User sees Models page content and layout matching model_page.png.
+  2. User can navigate to Models from the dashboard sidebar.
+
+**Plans:** TBD
+
+### Phase 8: Analytics page
+
+**Goal:** User sees the Analytics page matching analytic_page.png.
+
+**Depends on:** Phase 7
+
+**Requirements:** DASH-06
+
+**Success Criteria** (what must be TRUE):
+  1. User sees Analytics page content and layout matching analytic_page.png.
+  2. User can navigate to Analytics from the dashboard sidebar.
+
+**Plans:** TBD
+
+### Phase 9: Billing page(s)
+
+**Goal:** User sees Billing page(s) matching billing_page.png and billing_page_part_02.png.
+
+**Depends on:** Phase 8
+
+**Requirements:** DASH-07
+
+**Success Criteria** (what must be TRUE):
+  1. User sees Billing page content matching billing_page.png.
+  2. User sees additional Billing content/sections matching billing_page_part_02.png where applicable.
+  3. User can navigate to Billing from the dashboard sidebar.
+
+**Plans:** TBD
