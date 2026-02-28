@@ -1,6 +1,7 @@
 "use client";
 
 import { BillingSummaryCards } from "@/components/dashboard/billing/BillingSummaryCards";
+import { ComparePlansSection } from "@/components/dashboard/billing/ComparePlansSection";
 import { PurchasePlanSection } from "@/components/dashboard/billing/PurchasePlanSection";
 import { YourInvoicesSection } from "@/components/dashboard/billing/YourInvoicesSection";
 
@@ -13,6 +14,7 @@ export default function BillingPage() {
         <PurchasePlanSection />
         <YourInvoicesSection />
       </div>
+      <ComparePlansSection />
     </div>
   );
 }
