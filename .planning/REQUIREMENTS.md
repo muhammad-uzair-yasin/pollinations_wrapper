@@ -15,7 +15,7 @@
 ### Dashboard (milestone v1.1)
 
 - [x] **DASH-01**: User sees dashboard sidebar matching sidebar.png (logo, MENU nav, active state, badges, Upgrade Plan, Command Palette ⌘K)
-- [ ] **DASH-02**: User sees Overview page matching overview_page.png
+- [x] **DASH-02**: User sees Overview page matching overview_page.png
 - [ ] **DASH-03**: User sees API Keys page matching apikye_page.png
 - [ ] **DASH-04**: User sees Playground page in dashboard matching playground_page.png
 - [x] **DASH-05**: User sees Models page matching model_page.png
@@ -32,7 +32,7 @@
 | DOCS-04 | 1 | Complete |
 | DOCS-05 | 1 | Complete |
 | DASH-01 | 4 | Complete |
-| DASH-02 | 4 | Pending |
+| DASH-02 | 4 | Complete |
 | DASH-03 | 5 | Pending |
 | DASH-04 | 6 | Pending |
 | DASH-05 | 7 | Complete |
