@@ -36,8 +36,9 @@ See: .planning/PROJECT.md
 | # | Description | Date | Commit | Directory |
 |---|-------------|------|--------|-----------|
 | 1 | the sidebar should be static it should not move up and down only the enter section should change | 2026-02-28 | 5193045 | [1-the-sidebar-should-be-static-it-should-n](./quick/1-the-sidebar-should-be-static-it-should-n/) |
+| 2 | Playground Settings modal and Playground Images view from screenshots plaground_stting_page.png and play_ground_image_version.png | 2026-02-28 | (pending) | [2-playground-settings-modal-and-playground](./quick/2-playground-settings-modal-and-playground/) |
 
-**Last activity:** 2026-02-28 — Completed quick task 1: the sidebar should be static it should not move up and down only the enter section should change
+**Last activity:** 2026-02-28 — Completed quick task 2: Playground Settings modal and Playground Images view
 
 ## Decisions Log
 
