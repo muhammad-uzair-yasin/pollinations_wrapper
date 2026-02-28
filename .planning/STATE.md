@@ -37,6 +37,7 @@ See: .planning/PROJECT.md
 - Scroll-spy and active sidebar state
 - **Phase 1:** Docs page sections — Authentication, Chat Completions (endpoint, Code Examples tabs), Parameters table (15 params), Vision Support subsection
 - **Phase 2:** Playground page — top nav, sidebar (Chat/Images, New Chat, chat list, Settings), empty state, ChatHeader, ChatInputBar (model, input, auto-scroll, tokens, send); OmniGenAI branding, dark theme, UI only
+- **Phase 3 Plan 01:** DocEndpointSection + EmbeddingsSection + ImageGenerationSection (03-01-SUMMARY.md)
 - **Phase 04 Plan 01:** Dashboard shell — store (activeNavId, commandPaletteOpen), layout, DashboardLayout, sidebar (OmniGenAI, MENU nav, active state, badges, Upgrade Plan, ⌘K), CommandPalette (cmdk) (a4ed19e, 4680071)
 - **Phase 07 Plan 01:** Models page — /dashboard/models with header, ModelsCategoryStats (IMAGE active), controls, ModelsGrid; dashboard layout/sidebar with Models link (0451341, fd56367)
 
