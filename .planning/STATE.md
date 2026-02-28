@@ -40,8 +40,9 @@ See: .planning/PROJECT.md
 | 3 | Add Chat Completions section to match doc_03 (copy and table headers) | 2026-02-28 | bc9b9e8 | | [3-add-chat-completions-section-to-match-do](./quick/3-add-chat-completions-section-to-match-do/) |
 | 4 | Create models page like screenshots/models_page.png | 2026-02-28 | 4146e79 | | [4-create-models-page-like-screenshots](./quick/4-create-models-page-like-screenshots/) |
 | 5 | Create pricing page matching screenshots/priicing_page.png | 2026-02-28 | 5d9eb91 | Verified | [4-create-pricing-page-matching-screenshots](./quick/4-create-pricing-page-matching-screenshots/) |
+| 6 | Add image gen test to spec and speech to text sections (screenshots 09-14) | 2026-02-28 | d91d4f5 | Verified | [5-add-image-gen-test-to-spec-and-speech-to](./quick/5-add-image-gen-test-to-spec-and-speech-to/) |
 
-**Last activity:** 2026-02-28 — Completed quick task 4 (pricing): /pricing page with hero, cards, CTA, compare table, token usage, FAQ, Header active state
+**Last activity:** 2026-02-28 — Completed quick task 6: Image Gen + Speech-to-Text (and TTS) docs sections with Code Examples and Parameters
 
 ## Decisions Log
 
