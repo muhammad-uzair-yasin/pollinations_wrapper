@@ -57,7 +57,7 @@ Plans:
   3. User sees Overview page content matching overview_page.png when selecting Overview.
   4. User can trigger Command Palette (⌘K) from the dashboard.
 
-**Plans:** 2/2 plans executed
+**Plans:** 2/2 plans complete
 
 Plans:
 - [x] 04-01-PLAN.md — Dashboard shell: sidebar (logo, MENU nav, active state, badges, Upgrade Plan, Command Palette ⌘K) — 2026-02-28
