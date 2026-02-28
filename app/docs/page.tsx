@@ -5,7 +5,6 @@ import { EmbeddingsSection } from "@/components/docs/EmbeddingsSection";
 import { ImageGenerationSection } from "@/components/docs/ImageGenerationSection";
 import { TextToSpeechSection } from "@/components/docs/TextToSpeechSection";
 import { SpeechToTextSection } from "@/components/docs/SpeechToTextSection";
-import { ModerationsSection } from "@/components/docs/ModerationsSection";
 import { ResponsesSection } from "@/components/docs/ResponsesSection";
 import { ModelsSection } from "@/components/docs/ModelsSection";
 import { UsageStatisticsSection } from "@/components/docs/UsageStatisticsSection";
@@ -21,7 +20,6 @@ export default function DocsPage() {
       <ImageGenerationSection />
       <TextToSpeechSection />
       <SpeechToTextSection />
-      <ModerationsSection />
       <ResponsesSection />
       <ModelsSection />
       <UsageStatisticsSection />
