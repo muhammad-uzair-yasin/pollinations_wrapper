@@ -109,7 +109,7 @@ Plans:
   1. User sees Models page content and layout matching model_page.png.
   2. User can navigate to Models from the dashboard sidebar.
 
-**Plans:** 1 plan
+**Plans:** 1/1 plans complete
 
 Plans:
 - [ ] 07-01-PLAN.md — Models page content (header, category stats, controls, grid) and sidebar link
