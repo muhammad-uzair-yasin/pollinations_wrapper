@@ -98,6 +98,11 @@ None — no external service configuration required.
 - DocEndpointSection and first two section components (Embeddings, Image Generation) are in place and wired on `/docs`.
 - Ready for 03-02 (TextToSpeech, SpeechToText, Moderations, Responses, Models, UsageStatistics, ResourcesSection) using the same pattern.
 
+## Self-Check: PASSED
+
+- All created files present: DocEndpointSection.tsx, EmbeddingsSection.tsx, ImageGenerationSection.tsx, 03-01-SUMMARY.md
+- Task commits verified: 7bef259, 38309e8, 5086d25
+
 ---
 *Phase: 03-docs-pages-06-18*
 *Completed: 2026-02-28*
