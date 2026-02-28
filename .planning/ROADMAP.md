@@ -75,10 +75,10 @@ Plans:
   1. User sees API Keys page layout and content matching apikye_page.png.
   2. User can reach API Keys from the sidebar and the page renders correctly.
 
-**Plans:** 1 plan
+**Plans:** 1/1 plans complete
 
 Plans:
-- [ ] 05-01-PLAN.md — API Keys page content and components (toolbar, table, pagination) matching apikye_page.png; human verify layout and sidebar access
+- [x] 05-01-PLAN.md — API Keys page content and components (toolbar, table, pagination) matching apikye_page.png; human verify layout and sidebar access (completed 2026-02-28)
 
 ### Phase 6: Playground page (dashboard)
 

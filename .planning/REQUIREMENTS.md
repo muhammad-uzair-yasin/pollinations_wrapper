@@ -16,7 +16,7 @@
 
 - [x] **DASH-01**: User sees dashboard sidebar matching sidebar.png (logo, MENU nav, active state, badges, Upgrade Plan, Command Palette ⌘K)
 - [x] **DASH-02**: User sees Overview page matching overview_page.png
-- [ ] **DASH-03**: User sees API Keys page matching apikye_page.png
+- [x] **DASH-03**: User sees API Keys page matching apikye_page.png
 - [x] **DASH-04**: User sees Playground page in dashboard matching playground_page.png
 - [x] **DASH-05**: User sees Models page matching model_page.png
 - [x] **DASH-06**: User sees Analytics page matching analytic_page.png
@@ -33,7 +33,7 @@
 | DOCS-05 | 1 | Complete |
 | DASH-01 | 4 | Complete |
 | DASH-02 | 4 | Complete |
-| DASH-03 | 5 | Pending |
+| DASH-03 | 5 | Complete |
 | DASH-04 | 6 | Complete |
 | DASH-05 | 7 | Complete |
 | DASH-06 | 8 | Complete |
