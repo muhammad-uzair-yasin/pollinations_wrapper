@@ -200,3 +200,35 @@ export const chatCompletionsFetch = `fetch("${BASE}/chat/completions", {
 })
   .then(res => res.json())
   .then(data => console.log(data));`;
+
+// --- Responses: streaming / SSE (conceptual; no single endpoint) ---
+export const responsesStreamingFetch = `const res = await fetch("${BASE}/chat/completions", {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json",
+    "Authorization": "Bearer YOUR_API_KEY"
+  },
+  body: JSON.stringify({
+    model: "gpt-4o",
+    messages: [{ role: "user", content: "Hello" }],
+    stream: true
+  })
+});
+
+const reader = res.body?.getReader();
+const decoder = new TextDecoder();
+if (reader) {
+  while (true) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    const chunk = decoder.decode(value, { stream: true });
+    // Parse SSE lines; each event may contain "data: {json}"
+    console.log(chunk);
+  }
+}`;
+
+export const responsesStreamingCurl = `curl -X POST ${BASE}/chat/completions \\
+  -H "Content-Type: application/json" \\
+  -H "Authorization: Bearer YOUR_API_KEY" \\
+  -d '{"model": "gpt-4o", "messages": [{"role": "user", "content": "Hello"}], "stream": true}' \\
+  -N`;
