@@ -126,7 +126,7 @@ Plans:
   1. User sees Analytics page content and layout matching analytic_page.png.
   2. User can navigate to Analytics from the dashboard sidebar.
 
-**Plans:** 1 plan
+**Plans:** 1/1 plans complete
 
 Plans:
 - [ ] 08-01-PLAN.md — Analytics route, sidebar link, page shell; donut and bar charts with mock data and Export CSV
